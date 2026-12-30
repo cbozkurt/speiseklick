@@ -154,3 +154,6 @@ header .in{gap:10px;min-height:64px}.gl .hero{margin-top:-65px}
 .dev{height:690px;border-radius:48px;padding:9px}.app{border-radius:39px}}
 @media(max-width:400px){.feat{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+footer nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:.95rem}
+footer nav a{text-decoration:none}footer nav a:hover{color:#fff;text-decoration:underline}
+.stand-d{margin-bottom:18px}.legal strong{color:var(--cream)}.legal h1{hyphens:auto;overflow-wrap:anywhere}
