@@ -20,6 +20,8 @@ Restoranlar için QR ve NFC ile açılan dijital menüler.
 3. Plesk'te 404 hata sayfası olarak `/404.html` dosyasını seç. Yanlış adres yazan misafir düzgün bir sayfa görür.
 4. Eski sürüm görünüyorsa Cloudflare'de önbelleği temizle.
 
+`style.css`, `app.js` ya da `scene.js` değişince HTML dosyalarındaki `?v=` sayısını bir artır. Yoksa ziyaretçinin tarayıcısı eski dosyayı kullanır ve tasarım bozuk görünür.
+
 ## Hukuki sayfalar
 
 `site/` içinde: `impressum.html`, `datenschutz.html`, `agb.html`, `avv.html` (GDPR Madde 28 veri işleme sözleşmesi). Dördü de her sayfanın altındaki linklerden açılır.
