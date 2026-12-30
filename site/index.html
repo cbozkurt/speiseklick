@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Speiseklick – digitale Speisekarte per QR-Code und NFC</title>
 <meta name="description" content="Digitale Speisekarten für Restaurants: Gäste scannen den QR-Code oder halten das Handy an den Aufsteller, und die Karte öffnet sich. Ohne App, in mehreren Sprachen.">
-<meta name="theme-color" content="#F4B93E">
+<meta name="theme-color" content="#0B0C1A">
 <link rel="canonical" href="https://speiseklick.com/">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
@@ -13,55 +13,46 @@
 </head>
 <body>
 <header><div class="in"><a class="logo" href="#start"><img src="img/icon.svg" alt="" width="38" height="38">Speiseklick</a>
-<nav><a href="#ablauf" data-t="n1">So geht’s</a><a href="#funktionen" data-t="n2">Funktionen</a><a href="#beispiel" data-t="n3">Beispiel</a><a href="#kontakt" data-t="n4">Kontakt</a></nav>
+<nav><a href="#ablauf" data-t="n1">So geht’s</a><a href="#funktionen" data-t="n2">Funktionen</a><a href="#beispiel" data-t="n3">Beispiel</a><a href="#fragen" data-t="fq">Häufige Fragen</a></nav>
 <div class="langs" role="group" aria-label="Sprache"><button type="button" data-l="de" lang="de" aria-label="Deutsch" aria-pressed="true">DE</button><button type="button" data-l="tr" lang="tr" aria-label="Türkçe" aria-pressed="false">TR</button><button type="button" data-l="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div></div></header>
 <main id="start">
 <section class="hero band" id="hero"><div class="stage"><canvas id="c3d" aria-hidden="true"></canvas><div class="in"><div class="cap">
 <h1 data-t="h1">Ihre Speisekarte öffnet sich am Tisch</h1>
 <p class="lead" data-t="lead">Gäste scannen den QR-Code oder halten ihr Handy an den Aufsteller. Schon sehen sie Ihre Karte, in ihrer Sprache und ohne App.</p>
-<div class="cta"><a class="btn" href="#kontakt" data-t="ask">Speisekarte anfragen</a><a class="btn line" href="https://speiseklick.com/jovanotti/" data-t="demo">Echte Karte ansehen</a></div>
+<div class="cta"><a class="btn" href="https://speiseklick.com/jovanotti/" data-t="demo">Echte Karte ansehen</a><a class="btn line" href="#funktionen" data-t="ask">Hier ausprobieren</a></div>
 <p class="fine" data-t="fine">Den QR-Code im Bild können Sie gleich ausprobieren.</p></div>
 <div class="cap more"><h2 data-t="s1">Handy anhalten</h2><p class="lead" data-t="s1p">An den NFC-Aufsteller halten oder den QR-Code mit der Kamera scannen.</p></div>
 <div class="cap more"><h2 data-t="s2">Karte lesen</h2><p class="lead" data-t="s2p">Die Karte öffnet sich im Browser, mit Bildern, Preisen und Allergenen.</p></div>
-<div class="cap more"><h2 data-t="s3">Beim Service bestellen</h2><p class="lead" data-t="s3p">Gäste merken sich ihre Gerichte und zeigen dem Service die Liste.</p></div>
+<div class="cap more"><h2 data-t="s3">Beim Service bestellen</h2><p class="lead" data-t="s3p">Gäste merken sich ihre Gerichte und zeigen dem Service die Liste.</p></div><div class="bar" aria-hidden="true"><i id="prog"></i></div>
 <div class="scene"><img class="p2" src="img/bauernsalat.svg" alt="" width="190" height="190"><img class="p1" src="img/vegetariano.svg" alt="" width="250" height="250">
 <div class="phone"><div class="scr"><div class="scr-top"><img src="img/jovanotti-logo.png" alt="Trattoria Jovanotti" width="441" height="191"><b id="scr-l">DE</b></div><h3 data-t="rec">Aus der Karte</h3>
 <div class="dish"><img src="img/lachs.svg" alt="" width="84" height="84"><div><b data-t="an">Geräucherter Lachs auf Rucola</b><small data-t="ad">mit Cherrytomaten, dazu Gebäck</small><em>11,80 €</em></div></div><div class="dish"><img src="img/margherita.svg" alt="" width="84" height="84"><div><b data-t="bn">Pizza Margherita</b><small data-t="bd">Allergene: A, G</small><em>9,50 €</em></div></div><div class="dish"><img src="img/penne.svg" alt="" width="84" height="84"><div><b data-t="cn">Penne Prima Vera</b><small data-t="cd">mit Gemüse und Cremesauce</small><em>12,90 €</em></div></div><div class="dish"><img src="img/kuenefe.svg" alt="" width="84" height="84"><div><b data-t="kn">Künefe</b><small data-t="kd">Fadennudeln, Käse und Zuckersirup</small><em>6,90 €</em></div></div></div></div>
 <img class="p3" src="img/spaghetti.svg" alt="" width="210" height="210">
 <div class="stand"><b data-t="st1">Speisekarte</b><img src="img/qr-jovanotti.svg" alt="QR-Code: speiseklick.com/jovanotti" width="122" height="122"><span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M8 15a11 11 0 0 1 0 10M17 10a21 21 0 0 1 0 20M26 5a31 31 0 0 1 0 30"/></svg><i style="font-style:normal" data-t="st2">oder Handy hier anhalten</i></span></div></div></div></div></section>
-<div style="background:var(--gold)"><svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40q90-40 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0V70H0Z" fill="#FFF9EC"/></svg></div>
 
 <section class="band how" id="ablauf"><div class="in"><h2 data-t="hw">So läuft es am Tisch</h2><ol class="steps">
 <li><svg viewBox="0 0 250 180" aria-hidden="true"><rect width="250" height="180" rx="28" fill="#F4B93E"/><rect x="0" y="146" width="250" height="34" fill="#A96B3C"/><rect x="40" y="52" width="78" height="98" rx="10" fill="#FFF9EC"/><g fill="none" stroke="#1C2050" stroke-width="6" stroke-linecap="round"><path d="M64 86a22 22 0 0 1 0 28M76 77a38 38 0 0 1 0 46M88 68a54 54 0 0 1 0 64"/></g><g transform="rotate(18 180 90)"><rect x="142" y="26" width="72" height="136" rx="14" fill="#0D0F28"/><rect x="148" y="33" width="60" height="122" rx="9" fill="#2B3078"/></g></svg><h3 data-t="s1">Handy anhalten</h3><p data-t="s1p">An den NFC-Aufsteller halten oder den QR-Code mit der Kamera scannen.</p></li>
 <li><svg viewBox="0 0 250 180" aria-hidden="true"><rect width="250" height="180" rx="28" fill="#1C2050"/><rect x="78" y="22" width="94" height="180" rx="18" fill="#0D0F28"/><rect x="85" y="30" width="80" height="170" rx="12" fill="#FFF9EC"/><g fill="#F4B93E"><circle cx="103" cy="62" r="12"/><circle cx="103" cy="100" r="12"/><circle cx="103" cy="138" r="12"/></g><g stroke="#1C2050" stroke-width="5" stroke-linecap="round"><path d="M123 57h32M123 67h20M123 95h26M123 105h32M123 133h32M123 143h16"/></g></svg><h3 data-t="s2">Karte lesen</h3><p data-t="s2p">Die Karte öffnet sich im Browser, mit Bildern, Preisen und Allergenen.</p></li>
 <li><svg viewBox="0 0 250 180" aria-hidden="true"><rect width="250" height="180" rx="28" fill="#C9431E"/><path d="M38 128a87 87 0 0 1 174 0Z" fill="#FFF9EC"/><path d="M125 41a87 87 0 0 1 87 87h-40a74 74 0 0 0-47-87Z" fill="#E7DAC2"/><circle cx="125" cy="36" r="9" fill="#FFF9EC"/><rect x="24" y="128" width="202" height="14" rx="7" fill="#1C2050"/></svg><h3 data-t="s3">Beim Service bestellen</h3><p data-t="s3p">Gäste merken sich ihre Gerichte und zeigen dem Service die Liste.</p></li></ol></div></section>
 
+<section class="band live" id="funktionen"><div class="in"><div><h2 data-t="ft">Mehr als ein PDF hinter einem QR-Code</h2><p class="lead" data-t="ftp">Probieren Sie es am Handy hier aus: Sprache wechseln, filtern, Gerichte merken.</p><ul class="feat">
+<li><h3 data-t="f1">Mehrere Sprachen</h3><p data-t="f1p">Die Beispielkarte gibt es auf Deutsch, Italienisch, Englisch, Französisch und Türkisch.</p></li><li><h3 data-t="f2">Allergene und Filter</h3><p data-t="f2p">Vegetarisch, vegan, scharf oder Fisch: Gäste finden schnell, was passt.</p></li><li><h3 data-t="f3">Merkliste</h3><p data-t="f3p">Gerichte antippen und die Liste mit Summe beim Bestellen herzeigen.</p></li><li><h3 data-t="f4">Bewertungsseite</h3><p data-t="f4p">Ein zweiter Link führt jeden Gast, zufrieden oder kritisch, direkt zu Google und Instagram.</p></li></ul></div>
+<div class="dev"><div class="app" id="app"><div class="app-h"><img src="img/jovanotti-logo.png" alt="Trattoria Jovanotti" width="441" height="191"></div><div class="row" id="dl" role="group" aria-label="Sprache der Karte"></div><div class="row" id="df" role="group" aria-label="Filter"></div><ul id="dishes"></ul><div class="sum" aria-live="polite"><span id="sl"></span><span id="sp"></span></div></div></div></div></section>
+
 <section class="band addr"><div class="in"><div><h2 data-t="ad2">Ihr Restaurant bekommt seine eigene Adresse</h2><p class="lead" data-t="adp">Kurz genug für Aufsteller, Visitenkarte und Instagram. Probieren Sie es mit Ihrem Namen.</p>
 <label for="name" data-t="adl">Name Ihres Restaurants</label><input id="name" type="text" maxlength="40" autocomplete="off" value="Gasthaus Sonne"><p class="url" aria-live="polite">speiseklick.com/<b id="slug">gasthaus-sonne</b></p></div>
 <div class="card"><strong id="cname">Gasthaus Sonne</strong><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M8 15a11 11 0 0 1 0 10M17 10a21 21 0 0 1 0 20M26 5a31 31 0 0 1 0 30"/></svg><p data-t="hold">Handy hier anhalten</p><small>speiseklick.com/<span id="cslug">gasthaus-sonne</span></small></div></div></section>
 
-<section class="band" id="funktionen"><div class="in"><h2 data-t="ft">Mehr als ein PDF hinter einem QR-Code</h2><div class="show">
-<div class="try"><img src="img/lachs.svg" alt="" width="280" height="280"><h3 id="tn">Geräucherter Lachs auf Rucola</h3><p id="td">serviert mit Cherrytomaten, dazu Gebäck</p><div class="row"><span id="ta">Allergene: D – Fisch</span><b>11,80 €</b></div>
-<div class="tabs" id="tabs" role="group" aria-label="Sprache des Gerichts"></div></div>
-<ul class="feat">
-<li><svg viewBox="0 0 40 40" fill="none" stroke="#C9431E" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="16"/><path d="M4 20h32M20 4c6 6 6 26 0 32M20 4c-6 6-6 26 0 32"/></svg><h3 data-t="f1">Mehrere Sprachen</h3><p data-t="f1p">Die Beispielkarte gibt es auf Deutsch, Italienisch, Englisch, Französisch und Türkisch.</p></li>
-<li><svg viewBox="0 0 40 40" fill="none" stroke="#C9431E" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 34C5 16 16 6 35 6c0 19-10 30-27 25M7 34c4-10 10-16 18-20"/></svg><h3 data-t="f2">Allergene und Filter</h3><p data-t="f2p">Vegetarisch, vegan, scharf oder Fisch: Gäste finden schnell, was passt.</p></li>
-<li><svg viewBox="0 0 40 40" fill="none" stroke="#C9431E" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 34S5 25 5 14.500A8 8 0 0 1 20 11a8 8 0 0 1 15 3.500C35 25 20 34 20 34Z"/></svg><h3 data-t="f3">Merkliste</h3><p data-t="f3p">Gerichte antippen, Mengen wählen, Liste beim Bestellen herzeigen.</p></li>
-<li><svg viewBox="0 0 40 40" fill="none" stroke="#C9431E" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 5 4.600 9.700 10.400 1.500-7.500 7.500 1.800 10.600L20 29.200l-9.300 5.100 1.800-10.600L5 16.200l10.400-1.500Z"/></svg><h3 data-t="f4">Bewertungsseite</h3><p data-t="f4p">Ein zweiter Link führt zufriedene wie kritische Gäste direkt zu Google und Instagram.</p></li></ul></div></div></section>
+<section class="band ref" id="beispiel"><div class="in"><div><h2 data-t="rf">So sieht eine fertige Karte aus</h2><p class="lead" data-t="rfp">Trattoria Jovanotti in Sollenau: die ganze Karte mit gezeichneten Gerichten, Suche, Filtern und fünf Sprachen.</p><a class="btn" href="https://speiseklick.com/jovanotti/" data-t="rfb">Karte öffnen</a></div><figure><img src="img/jovanotti-logo.png" alt="Trattoria Jovanotti" width="441" height="191"></figure></div></section>
 
-<section class="band ref" id="beispiel"><div class="in"><div><h2 data-t="rf">So sieht eine fertige Karte aus</h2><p class="lead" data-t="rfp">Trattoria Jovanotti in Sollenau: die ganze Karte mit gezeichneten Gerichten, Suche, Filtern und fünf Sprachen.</p><p class="place">speiseklick.com/jovanotti</p><a class="btn" href="https://speiseklick.com/jovanotti/" data-t="rfb">Karte öffnen</a></div><figure><img src="img/jovanotti-logo.png" alt="Trattoria Jovanotti" width="441" height="191"></figure></div></section>
-
-<section class="band"><div class="in faq"><h2 data-t="fq">Häufige Fragen</h2><div>
+<section class="band" id="fragen"><div class="in faq"><h2 data-t="fq">Häufige Fragen</h2><div>
 <details open><summary data-t="q1">Brauchen Gäste eine App?</summary><p data-t="a1">Nein. Die Karte öffnet sich im Browser des Handys.</p></details>
 <details><summary data-t="q2">Funktioniert NFC auf jedem Handy?</summary><p data-t="a2">Auf iPhones ab XS und XR und auf den meisten Android-Handys mit eingeschaltetem NFC. Für alle anderen steht der QR-Code daneben.</p></details>
 <details><summary data-t="q3">Muss ich bei neuen Preisen neu drucken?</summary><p data-t="a3">Nein. QR-Code und NFC-Aufsteller zeigen immer auf dieselbe Adresse. Geändert wird nur die Karte dahinter.</p></details>
 <details><summary data-t="q4">Was brauchen Sie von mir?</summary><p data-t="a4">Ihre aktuelle Speisekarte als Foto oder PDF, Ihr Logo und die Angaben zu den Allergenen.</p></details></div></div></section>
 
-<section class="band contact" id="kontakt"><div class="in"><h2 data-t="ct">Schicken Sie uns Ihre Speisekarte</h2><p class="lead" data-t="ctp">Ein Foto genügt für den Anfang. Wir melden uns und besprechen alles Weitere.</p>
-<!-- KONTAKT: hier echte Daten eintragen -->
-<ul class="ways"><li><span>WhatsApp</span><b><mark>+43 …</mark></b></li><li><span data-t="tel">Telefon</span><b><mark>+43 …</mark></b></li><li><span>E-Mail</span><b><mark>…@speiseklick.com</mark></b></li></ul></div></section>
 </main>
-<footer><div class="in"><a class="logo" href="index.html"><img src="img/icon.svg" alt="" width="38" height="38">Speiseklick</a><a href="impressum.html">Impressum</a><a href="datenschutz.html" data-t="priv">Datenschutz</a></div></footer>
+<footer><div class="in"><a class="logo" href="index.html"><img src="img/icon.svg" alt="" width="38" height="38">Speiseklick</a></div></footer>
 <script src="app.js"></script>
 <script type="module" src="scene.js"></script>
 </body>

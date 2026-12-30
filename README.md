@@ -10,6 +10,7 @@ Restoranlar için QR ve NFC ile açılan dijital menüler.
 | Klasör | İçinde ne var |
 | --- | --- |
 | `site/` | Ana site. Derleme adımı yok, dosyalar olduğu gibi yüklenir. |
+| `entwurf/` | Yayında olmayan Impressum ve Datenschutz taslakları. |
 | `qr/` | Restoranların QR kodları (`.svg` matbaa için, `.png` ekran için). |
 | `tools/qr.py` | Yeni restoran için QR kodu üretir. |
 
@@ -20,8 +21,10 @@ Restoranlar için QR ve NFC ile açılan dijital menüler.
 3. Plesk'te 404 hata sayfası olarak `/404.html` dosyasını seç. Yanlış adres yazan misafir düzgün bir sayfa görür.
 4. Eski sürüm görünüyorsa Cloudflare'de önbelleği temizle.
 
-Yayından önce sarı işaretli alanları doldur: `index.html` (iletişim), `impressum.html`, `datenschutz.html`.
-Kalanları bulmak için: `grep -n "<mark>" site/*.html`
+## Impressum ve Datenschutz
+
+Şu an sitede iletişim bilgisi ve bu iki sayfa yok. Taslakları `entwurf/` klasöründe duruyor.
+Avusturya'da yayındaki bir işletme sitesinde bu bilgiler gerekir: sarı alanları doldur, dosyaları `site/` içine taşı ve `index.html` altındaki `<footer>` kısmına linklerini ekle.
 
 ## Yeni restoran ekleme
 
