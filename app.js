@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 var T={
-tr:{n1:'Nasıl çalışır',n2:'Özellikler',n3:'Örnek',
+tr:{by:'Hizmet sağlayıcı:',n1:'Nasıl çalışır',n2:'Özellikler',n3:'Örnek',
 h1:'Menünüz masada açılsın',lead:'Misafir QR kodu okutur ya da telefonunu standa yaklaştırır. Menünüz kendi dilinde, uygulama indirmeden açılır.',ask:'Burada deneyin',demo:'Gerçek menüye bakın',fine:'Resimdeki QR kodu hemen deneyebilirsiniz.',
 rec:'Menüden',an:'Roka üzerinde füme somon',ad:'kiraz domates ve ekmekle',bn:'Pizza Margherita',bd:'Alerjenler: A, G',cn:'Penne Prima Vera',cd:'sebzeli, kremamsı sos ile',kn:'Künefe',kd:'tel kadayıf, peynir ve şerbet',st1:'Menü',st2:'veya telefonu yaklaştırın',
 hw:'Masada nasıl işler',s1:'Telefonu yaklaştırın',s1p:'NFC standına yaklaştırın ya da QR kodu kamerayla okutun.',s2:'Menüyü inceleyin',s2p:'Menü tarayıcıda açılır; görseller, fiyatlar ve alerjenler içindedir.',s3:'Garsona sipariş verin',s3p:'Misafir beğendiği yemekleri işaretler, listeyi garsona gösterir.',
@@ -9,7 +9,7 @@ ad2:'Restoranınızın kendi adresi olur',adp:'Stant, kartvizit ve Instagram iç
 ft:'QR kodun arkasındaki bir PDF’ten fazlası',ftp:'Buradaki telefonda deneyin: dili değiştirin, filtreleyin, yemek seçin.',f1:'Birden çok dil',f1p:'Örnek menü Almanca, İtalyanca, İngilizce, Fransızca ve Türkçe.',f2:'Alerjenler ve filtreler',f2p:'Vejetaryen, vegan, acılı ya da balık: misafir aradığını hemen bulur.',f3:'Seçim listesi',f3p:'Yemeğe dokunun, toplamıyla birlikte listeyi garsona gösterin.',f4:'Yorum sayfası',f4p:'İkinci bir link, memnun olan olmayan her misafiri doğrudan Google ve Instagram’a götürür.',
 rf:'Bitmiş bir menü böyle görünür',rfp:'Sollenau’daki Trattoria Jovanotti: çizimli yemekler, arama, filtreler ve beş dil ile menünün tamamı.',rfb:'Menüyü aç',
 fq:'Sık sorulanlar',q1:'Misafirin uygulama indirmesi gerekir mi?',a1:'Hayır. Menü telefonun tarayıcısında açılır.',q2:'NFC her telefonda çalışır mı?',a2:'iPhone XS ve XR’dan itibaren, ayrıca NFC’si açık çoğu Android telefonda çalışır. Diğerleri için QR kod yanında durur.',q3:'Fiyat değişince yeniden baskı gerekir mi?',a3:'Hayır. QR kod ve NFC standı hep aynı adresi açar. Yalnızca arkasındaki menü değişir.',q4:'Benden ne istiyorsunuz?',a4:'Güncel menünüzün fotoğrafı ya da PDF’i, logonuz ve alerjen bilgileri.'},
-en:{n1:'How it works',n2:'Features',n3:'Example',
+en:{by:'A service by',n1:'How it works',n2:'Features',n3:'Example',
 h1:'Your menu opens at the table',lead:'Guests scan the QR code or hold their phone to the stand. Your menu appears in their language, with no app to install.',ask:'Try it here',demo:'See a real menu',fine:'You can try the QR code in the picture right now.',
 rec:'From the menu',an:'Smoked salmon on rocket',ad:'with cherry tomatoes and bread',bn:'Pizza Margherita',bd:'Allergens: A, G',cn:'Penne Prima Vera',cd:'with vegetables and cream sauce',kn:'Künefe',kd:'shredded pastry, cheese and syrup',st1:'Menu',st2:'or hold your phone here',
 hw:'How it works at the table',s1:'Hold the phone close',s1p:'Hold it to the NFC stand or scan the QR code with the camera.',s2:'Read the menu',s2p:'It opens in the browser, with pictures, prices and allergens.',s3:'Order with the staff',s3p:'Guests save the dishes they like and show the list to the staff.',
