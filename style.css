@@ -131,9 +131,6 @@ summary::after{content:"+";font-weight:400;font-size:1.800rem;line-height:1;colo
 details[open] summary::after{content:"–"}
 details p{padding:0 40px 26px 0;color:var(--mist)}
 
-footer{background:var(--deep);padding:30px max(5vw,20px);border-top:1px solid var(--line)}
-footer .in{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px}
-footer a:not(.logo){min-height:44px;display:inline-flex;align-items:center;color:var(--mist)}
 .legal{max-width:760px}
 .legal h1{font-size:clamp(2.300rem,5vw,3.600rem);margin-bottom:26px}
 .legal h2{font-size:1.450rem;margin:36px 0 8px}
@@ -154,8 +151,17 @@ header .in{gap:10px;min-height:64px}.gl .hero{margin-top:-65px}
 .dev{height:690px;border-radius:48px;padding:9px}.app{border-radius:39px}}
 @media(max-width:400px){.feat{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-footer nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:.95rem}
-footer nav a{text-decoration:none}footer nav a:hover{color:#fff;text-decoration:underline}
 .stand-d{margin-bottom:18px}.legal strong{color:var(--cream)}.legal h1{hyphens:auto;overflow-wrap:anywhere}
-.by{flex-basis:100%;font-size:.8rem;color:#7F84A6}
-footer .by a{color:inherit;text-decoration:none;min-height:0;display:inline}footer .by a:hover{text-decoration:underline}
+
+/* ---- footer ---- */
+footer{background:var(--night);padding:0 max(5vw,20px);font-size:.98rem}
+footer .in{border-top:1px solid var(--line);padding:56px 0 30px}
+.f-top{display:flex;justify-content:space-between;align-items:flex-start;gap:36px 60px;flex-wrap:wrap}
+footer .logo{display:inline-flex;font-size:1.500rem}
+.f-top p{color:var(--mist);margin-top:12px}
+footer nav{display:grid;grid-template-columns:repeat(2,auto);gap:4px 56px}
+footer nav a{color:var(--mist);text-decoration:none;min-height:40px;display:flex;align-items:center;transition:color .2s}
+footer nav a:hover{color:#fff}
+.f-end{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 30px;margin-top:52px;font-size:.84rem;color:#7F84A6}
+.f-end a{color:inherit;text-decoration:none}.f-end a:hover{color:var(--cream)}
+@media(max-width:700px){footer .in{padding:44px 0 26px}footer nav{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px}.f-end{margin-top:36px}}
